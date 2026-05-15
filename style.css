@@ -1,0 +1,29 @@
+body{
+    background-image: url("pictures/colosium.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin:0;
+}
+
+#clock-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid;
+    height: 100vh;
+    
+} 
+
+#clock{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 6.5rem;
+    font-weight:bold;
+    text-align: center;
+    color: aqua;
+    backdrop-filter: blur(4px);
+    width: 100%;
+    
+}
+
